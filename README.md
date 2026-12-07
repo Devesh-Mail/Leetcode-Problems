@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0396-rotate-function) |
 | [0678-valid-parenthesis-string](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0877-stone-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/0678-valid-parenthesis-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Devesh-Mail/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
